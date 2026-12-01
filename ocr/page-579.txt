@@ -1,0 +1,28 @@
+INTTEST4
+GROUPA
+GROUPB
+Which of thefollowinycanpossiblybelong togroupA?
+1
+2
+3
+S
+S
++
+XX
+GROUPA
+GROUPB
+Whichof thefollowing canpossiblybeiong to groupA?
+A
+X
+3.Write the number of choice containing last digit of the smallest
+numberofthefollowing
+564321
+365214
+615342
+146235
+(1)5(2)2
+(3)1
+(4)
+4
+Find if the two cubesare alike.WriteYes'or'No'on the answer
+sheet.

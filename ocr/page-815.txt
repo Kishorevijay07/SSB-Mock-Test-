@@ -1,0 +1,40 @@
+34
+Whichnumberdoesnotfit in theprinciplefollowed.
+3,9,27,81,243,723,2187.
+(1)27
+(2）81
+(3）243
+(4)723
+(5）2187
+35
+Find the number of the word which does not belong to the same class as the
+others.
+1-IMPROVE
+2-MAR
+3-REFINE
+4-RECTIFY
+5-MEND
+36.
+Find the number of the group of letters which doesnotbelong to the same
+classastheothers.
+1-HIGJ
+2-UVTW
+3-MNLO
+4-CDBE
+5-ONMP
+37
+Find thenumberof thecorrectanswer.
+If NIT iscoded asMKS,then PRJNTwillbe coded as
+1-OHPTS
+2-OTHPS
+3-OTPHS
+4-OUIOS
+5-OTGOS
+38.
+Find thenumberof the correctanswer.
+IfSXzWiscodedas8314,thenRUTYwillbecodedas
+1-9627
+2-9672
+3-6927
+4-6972
+5-9762

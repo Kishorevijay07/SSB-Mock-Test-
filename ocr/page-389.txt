@@ -1,0 +1,19 @@
+thefollowing
+Write thenumber of thechoice containing last digit of the smallestnumber of
+(1）5
+564321
+GROUPA
+△△
+GROUPA
+(2）2
+365214
+YES
+XX
+(3）1
+615349
+F8
+GROUPB
+GROUPB
+(州)
+146235
+are

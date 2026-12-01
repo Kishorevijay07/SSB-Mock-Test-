@@ -1,0 +1,20 @@
+Write the.number of the word which will come Lastin thedictionary
+(1)Nod
+(2)0pen
+(3)React
+(4)Wedgei5)Urge
+2
+(1)Angle
+(2)Line
+(3)Triangie
+(4)Pentagon
+(5)Square
+3
+厂
+7
+5
+C
+Write the number of the figure whichwll come next in the serie
+O0OO□△OOO00OO
+2
+△

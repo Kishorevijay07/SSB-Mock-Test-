@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('tools/verified_bank.py');s=p.read_text(encoding='utf8');key="Path('src/verified-questions.json').write_text";extra="""add(21,32,'Visual series','Which numbered figure comes next in the series?',['Figure 1','Figure 2','Figure 3','Figure 4','Figure 5'],5,'A semicircle is added to the next side and the previous semicircle is then removed. After the right and top pair, only the top semicircle remains.')\nout[-1]['image']='/oir/c21.png'\n""";s=s.replace(key,extra+key);p.write_text(s,encoding='utf8')

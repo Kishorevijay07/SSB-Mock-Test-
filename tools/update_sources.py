@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('src/bank.ts');s=p.read_text(encoding='utf8').replace('sourcePage?:number; image?:string;',"sourcePage?:number; sourceDocument?:string; answerKeyPage?:number; answerKeyStatus?:string; image?:string;");p.write_text(s,encoding='utf8')
+p=Path('src/main.tsx');s=p.read_text(encoding='utf8').replace("{current.sourceType}{current.sourcePage?` · Page ${current.sourcePage}`:''}","{current.sourceType}{current.sourceDocument?` · ${current.sourceDocument}`:''}{current.sourcePage?` · Page ${current.sourcePage}`:''}");p.write_text(s,encoding='utf8')
+p=Path('tools/check_partial.py');s=p.read_text(encoding='utf8').replace(" assert x['answerKeyPage']==62", " assert x.get('sourcePage') and x.get('sourceDocument')\n assert x.get('answerKeyStatus') in ('Matched source key','Independently solved; printed key not located')");p.write_text(s,encoding='utf8')

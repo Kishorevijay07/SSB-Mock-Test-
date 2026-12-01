@@ -1,0 +1,20 @@
+thefollowing
+Find if the two cubes are alikeWriteYes'orNo'on theAnswer sheet.
+Write thenumber of thechoice containing last digitof the smallestnumber of
+WHICHONEOFTHEFOLLOWINGCUBESCANPOSSIBLYBELONGTOGROUPA
+(1）5
+564321
+GROUPA
+△△
+GROUPA
+(2）2
+365214
+XX
+(3）1
+615349
+88
+GROUPB
+GROUPB
+(州)
+146235
+are

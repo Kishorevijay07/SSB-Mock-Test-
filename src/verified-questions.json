@@ -1,0 +1,3308 @@
+[
+  {
+    "id": "pdf-2-3",
+    "topic": "Number comparison",
+    "text": "Write the number of the choice containing the last digit of the smallest number: 564321, 365214, 615342, 146235.",
+    "options": [
+      {
+        "id": "1",
+        "text": "5"
+      },
+      {
+        "id": "2",
+        "text": "2"
+      },
+      {
+        "id": "3",
+        "text": "1"
+      },
+      {
+        "id": "4",
+        "text": "4"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "146235 is the smallest number and its last digit is 5.",
+    "sourceType": "From PDF",
+    "sourcePage": 2,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-3-5",
+    "topic": "Reasoning",
+    "text": "An efficient management initiates labour-strikes, and later on works against them to make them a success. Which choice applies best to the statement?",
+    "options": [
+      {
+        "id": "1",
+        "text": "True"
+      },
+      {
+        "id": "2",
+        "text": "Probable"
+      },
+      {
+        "id": "3",
+        "text": "False"
+      },
+      {
+        "id": "4",
+        "text": "Absurd"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "The statement is internally contradictory: working against strikes cannot make those strikes a success.",
+    "sourceType": "From PDF",
+    "sourcePage": 3,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-3-7",
+    "topic": "Reasoning",
+    "text": "India is a secular state because:",
+    "options": [
+      {
+        "id": "1",
+        "text": "The President of the country lives in seclusion."
+      },
+      {
+        "id": "2",
+        "text": "There is full freedom of speech and writing."
+      },
+      {
+        "id": "3",
+        "text": "Indian Government has no religion and treats all religions at par."
+      },
+      {
+        "id": "4",
+        "text": "Indians are orthodox and God-fearing men."
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "A secular state does not adopt a religion and treats religions equally.",
+    "sourceType": "From PDF",
+    "sourcePage": 3,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-4-11",
+    "topic": "Synonyms",
+    "text": "Choose the word that can replace “Repair” without changing its meaning: Repair this shirt in the best possible way.",
+    "options": [
+      {
+        "id": "1",
+        "text": "Sew"
+      },
+      {
+        "id": "2",
+        "text": "Shoes"
+      },
+      {
+        "id": "3",
+        "text": "Couple"
+      },
+      {
+        "id": "4",
+        "text": "Mend"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Mend means to repair.",
+    "sourceType": "From PDF",
+    "sourcePage": 4,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-6-28",
+    "topic": "Synonyms",
+    "text": "Choose the word that can replace “hate” without changing its meaning: He advised to hate the immoral persons.",
+    "options": [
+      {
+        "id": "1",
+        "text": "Mice"
+      },
+      {
+        "id": "2",
+        "text": "Detest"
+      },
+      {
+        "id": "3",
+        "text": "Resist"
+      },
+      {
+        "id": "4",
+        "text": "Rebel"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Detest means hate intensely.",
+    "sourceType": "From PDF",
+    "sourcePage": 6,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-7-33",
+    "topic": "Dictionary order",
+    "text": "Which word will come last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Trophy"
+      },
+      {
+        "id": "2",
+        "text": "Vertex"
+      },
+      {
+        "id": "3",
+        "text": "Ulterior"
+      },
+      {
+        "id": "4",
+        "text": "Rabbit"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Vertex begins with V, after R, T and U.",
+    "sourceType": "From PDF",
+    "sourcePage": 7,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-7-34",
+    "topic": "Dictionary order",
+    "text": "Which word will come last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Jaw"
+      },
+      {
+        "id": "2",
+        "text": "Jork"
+      },
+      {
+        "id": "3",
+        "text": "Junior"
+      },
+      {
+        "id": "4",
+        "text": "Juice"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Junior follows Jaw and Jork; within Ju, n follows i in Juice.",
+    "sourceType": "From PDF",
+    "sourcePage": 7,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-7-36",
+    "topic": "Dictionary order",
+    "text": "Which word will come last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Spider"
+      },
+      {
+        "id": "2",
+        "text": "Depart"
+      },
+      {
+        "id": "3",
+        "text": "Label"
+      },
+      {
+        "id": "4",
+        "text": "Budget"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Spider begins with S, after B, D and L.",
+    "sourceType": "From PDF",
+    "sourcePage": 7,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-7-39",
+    "topic": "Dictionary order",
+    "text": "Which word will come last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Wicket"
+      },
+      {
+        "id": "2",
+        "text": "Homage"
+      },
+      {
+        "id": "3",
+        "text": "Ugly"
+      },
+      {
+        "id": "4",
+        "text": "Quack"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Wicket begins with W, after H, Q and U.",
+    "sourceType": "From PDF",
+    "sourcePage": 7,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-8-40",
+    "topic": "Arithmetic",
+    "text": "A gave a ten rupee note to a bearer to be changed for two ice creams costing 95 paise each. After paying a tip to the bearer he had only seven rupees and twenty paise left. The tip given to the bearer was:",
+    "options": [
+      {
+        "id": "1",
+        "text": "135 paise"
+      },
+      {
+        "id": "2",
+        "text": "90 paise"
+      },
+      {
+        "id": "3",
+        "text": "25 paise"
+      },
+      {
+        "id": "4",
+        "text": "85 paise"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "1000 − 2 × 95 − 720 = 90 paise.",
+    "sourceType": "From PDF",
+    "sourcePage": 8,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-19-5",
+    "topic": "Analogies",
+    "text": "Gold is to Ornament as Wood is to",
+    "options": [
+      {
+        "id": "1",
+        "text": "Forest"
+      },
+      {
+        "id": "2",
+        "text": "Tree"
+      },
+      {
+        "id": "3",
+        "text": "Furniture"
+      },
+      {
+        "id": "4",
+        "text": "Saw-dust"
+      },
+      {
+        "id": "5",
+        "text": "Timber"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Gold is a material used to make ornaments, as wood is used to make furniture.",
+    "sourceType": "From PDF",
+    "sourcePage": 19,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-21-15",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Hat"
+      },
+      {
+        "id": "2",
+        "text": "Head"
+      },
+      {
+        "id": "3",
+        "text": "Cap"
+      },
+      {
+        "id": "4",
+        "text": "Turban"
+      },
+      {
+        "id": "5",
+        "text": "Helmet"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Head is a body part; the others are worn on the head.",
+    "sourceType": "From PDF",
+    "sourcePage": 21,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-22-20",
+    "topic": "Analogies",
+    "text": "Fan is to Blades as Wheel is to",
+    "options": [
+      {
+        "id": "1",
+        "text": "Car"
+      },
+      {
+        "id": "2",
+        "text": "Machine"
+      },
+      {
+        "id": "3",
+        "text": "Spokes"
+      },
+      {
+        "id": "4",
+        "text": "Form"
+      },
+      {
+        "id": "5",
+        "text": "Motion"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Blades are components of a fan; spokes are components of a wheel.",
+    "sourceType": "From PDF",
+    "sourcePage": 22,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-24-26",
+    "topic": "Analogies",
+    "text": "Remembering is to Forgetting as Knowledge is to",
+    "options": [
+      {
+        "id": "1",
+        "text": "Foolish"
+      },
+      {
+        "id": "2",
+        "text": "Ignorance"
+      },
+      {
+        "id": "3",
+        "text": "Illiterate"
+      },
+      {
+        "id": "4",
+        "text": "Learned"
+      },
+      {
+        "id": "5",
+        "text": "Rustic"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Remembering and forgetting are opposites, as are knowledge and ignorance.",
+    "sourceType": "From PDF",
+    "sourcePage": 24,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-29-4",
+    "topic": "Analogies",
+    "text": "Medicine is to Doctor as Education is to",
+    "options": [
+      {
+        "id": "1",
+        "text": "Book"
+      },
+      {
+        "id": "2",
+        "text": "School"
+      },
+      {
+        "id": "3",
+        "text": "Teacher"
+      },
+      {
+        "id": "4",
+        "text": "University"
+      },
+      {
+        "id": "5",
+        "text": "Lesson"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "A doctor practices medicine; a teacher provides education.",
+    "sourceType": "From PDF",
+    "sourcePage": 29,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-33-25",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Desirable"
+      },
+      {
+        "id": "2",
+        "text": "Abominable"
+      },
+      {
+        "id": "3",
+        "text": "Detestable"
+      },
+      {
+        "id": "4",
+        "text": "Hateful"
+      },
+      {
+        "id": "5",
+        "text": "Offensive"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Desirable is favourable; the other words express unfavourable qualities.",
+    "sourceType": "From PDF",
+    "sourcePage": 33,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-42-7",
+    "topic": "Word relationships",
+    "text": "Which pair is different from the other pairs?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Announce and Advertise"
+      },
+      {
+        "id": "2",
+        "text": "Hate and Detest"
+      },
+      {
+        "id": "3",
+        "text": "Declare and Cancel"
+      },
+      {
+        "id": "4",
+        "text": "Admire and Adore"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Declare and cancel differ in meaning; the other pairs are similar in meaning.",
+    "sourceType": "From PDF",
+    "sourcePage": 42,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-19-6",
+    "topic": "Visual analogy",
+    "text": "Figures A and B are related. Which numbered figure has the same relationship to figure C?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Figure 1"
+      },
+      {
+        "id": "2",
+        "text": "Figure 2"
+      },
+      {
+        "id": "3",
+        "text": "Figure 3"
+      },
+      {
+        "id": "4",
+        "text": "Figure 4"
+      },
+      {
+        "id": "5",
+        "text": "Figure 5"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Rotate the three symbols in A by 180 degrees to obtain B. Applying the same rotation to C gives figure 1.",
+    "sourceType": "From PDF",
+    "sourcePage": 19,
+    "answerKeyPage": 62,
+    "image": "/oir/b06.svg",
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-21-13",
+    "topic": "Visual series",
+    "text": "Which numbered figure comes next in the series?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Figure 1"
+      },
+      {
+        "id": "2",
+        "text": "Figure 2"
+      },
+      {
+        "id": "3",
+        "text": "Figure 3"
+      },
+      {
+        "id": "4",
+        "text": "Figure 4"
+      },
+      {
+        "id": "5",
+        "text": "Figure 5"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "The groups have four rectangles then one triangle, three rectangles then two triangles, and two rectangles then three triangles.",
+    "sourceType": "From PDF",
+    "sourcePage": 21,
+    "answerKeyPage": 62,
+    "image": "/oir/b13.svg",
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-29-2",
+    "topic": "Visual series",
+    "text": "Which numbered figure comes next in the series?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Figure 1"
+      },
+      {
+        "id": "2",
+        "text": "Figure 2"
+      },
+      {
+        "id": "3",
+        "text": "Figure 3"
+      },
+      {
+        "id": "4",
+        "text": "Figure 4"
+      },
+      {
+        "id": "5",
+        "text": "Figure 5"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Every other shape is a rectangle, while the intervening shapes alternate between triangle and circle.",
+    "sourceType": "From PDF",
+    "sourcePage": 29,
+    "answerKeyPage": 62,
+    "image": "/oir/c02.svg",
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-7-35",
+    "topic": "Number patterns",
+    "text": "How many 4s come just after 9 in the following numbers? 4 9 4 3 9 2 4 9 1 2 9 4 5 7 3 8 9 3 2 1 4 9 4 1 9 4 3 4 9",
+    "options": [
+      {
+        "id": "1",
+        "text": "2"
+      },
+      {
+        "id": "2",
+        "text": "5"
+      },
+      {
+        "id": "3",
+        "text": "6"
+      },
+      {
+        "id": "4",
+        "text": "4"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "The adjacent pair 9, 4 occurs four times.",
+    "sourceType": "From PDF",
+    "sourcePage": 7,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-44-11",
+    "topic": "Word rearrangement",
+    "text": "Which choice is the last letter of the arranged word from the jumbled spelling G I G N I R B N?",
+    "options": [
+      {
+        "id": "1",
+        "text": "R"
+      },
+      {
+        "id": "2",
+        "text": "I"
+      },
+      {
+        "id": "3",
+        "text": "G"
+      },
+      {
+        "id": "4",
+        "text": "N"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "The letters rearrange to BRINGING, which ends in G.",
+    "sourceType": "From PDF",
+    "sourcePage": 44,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-44-13",
+    "topic": "Word relationships",
+    "text": "Which pair is different from the other pairs?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Hunt and Explore"
+      },
+      {
+        "id": "2",
+        "text": "Pursue and Follow"
+      },
+      {
+        "id": "3",
+        "text": "Investigate and Probe"
+      },
+      {
+        "id": "4",
+        "text": "Search and Secret"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "The first three pairs have similar meanings; search and secret do not.",
+    "sourceType": "From PDF",
+    "sourcePage": 44,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-49-23",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Dove"
+      },
+      {
+        "id": "2",
+        "text": "Crow"
+      },
+      {
+        "id": "3",
+        "text": "Pigeon"
+      },
+      {
+        "id": "4",
+        "text": "Sparrow"
+      },
+      {
+        "id": "5",
+        "text": "Hawk"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "A hawk is a bird of prey; the others are not raptors.",
+    "sourceType": "From PDF",
+    "sourcePage": 49,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-51-27",
+    "topic": "Number patterns",
+    "text": "If 4 × 3 = 34, 17 × 98 = 8971, and 25 × 12 = 2152, then 28 × 35 = ?",
+    "options": [
+      {
+        "id": "1",
+        "text": "5832"
+      },
+      {
+        "id": "2",
+        "text": "3528"
+      },
+      {
+        "id": "3",
+        "text": "3285"
+      },
+      {
+        "id": "4",
+        "text": "5382"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Reverse the order of the digits of the second number and then the first: 35 becomes 53 and 28 becomes 82.",
+    "sourceType": "From PDF",
+    "sourcePage": 51,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-53-31",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Work"
+      },
+      {
+        "id": "2",
+        "text": "Labour"
+      },
+      {
+        "id": "3",
+        "text": "Rest"
+      },
+      {
+        "id": "4",
+        "text": "Task"
+      },
+      {
+        "id": "5",
+        "text": "Toil"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Rest is the absence of work; the other words relate to work.",
+    "sourceType": "From PDF",
+    "sourcePage": 53,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-58-41",
+    "topic": "Analogies",
+    "text": "THIS is to THAT as NEAR is to",
+    "options": [
+      {
+        "id": "1",
+        "text": "THOSE"
+      },
+      {
+        "id": "2",
+        "text": "THESE"
+      },
+      {
+        "id": "3",
+        "text": "FAR"
+      },
+      {
+        "id": "4",
+        "text": "CLEAR"
+      },
+      {
+        "id": "5",
+        "text": "CLOSE"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "This and that contrast proximity and distance, as do near and far.",
+    "sourceType": "From PDF",
+    "sourcePage": 58,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-30-13",
+    "topic": "Analogies",
+    "text": "Black is to White as Virtue is to",
+    "options": [
+      {
+        "id": "1",
+        "text": "Red"
+      },
+      {
+        "id": "2",
+        "text": "Wisdom"
+      },
+      {
+        "id": "3",
+        "text": "Vice"
+      },
+      {
+        "id": "4",
+        "text": "Power"
+      },
+      {
+        "id": "5",
+        "text": "Purity"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Black and white are opposites, as are virtue and vice.",
+    "sourceType": "From PDF",
+    "sourcePage": 30,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-32-22",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Eye"
+      },
+      {
+        "id": "2",
+        "text": "Nose"
+      },
+      {
+        "id": "3",
+        "text": "Lip"
+      },
+      {
+        "id": "4",
+        "text": "Face"
+      },
+      {
+        "id": "5",
+        "text": "Forehead"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Eye, nose, lip and forehead are parts of the face; face is the whole.",
+    "sourceType": "From PDF",
+    "sourcePage": 32,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-34-30",
+    "topic": "Analogies",
+    "text": "Wealth is to Poverty as Health is to",
+    "options": [
+      {
+        "id": "1",
+        "text": "Hunger"
+      },
+      {
+        "id": "2",
+        "text": "Medicine"
+      },
+      {
+        "id": "3",
+        "text": "Weakness"
+      },
+      {
+        "id": "4",
+        "text": "Disease"
+      },
+      {
+        "id": "5",
+        "text": "Discomfort"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Wealth and poverty contrast, as do health and disease.",
+    "sourceType": "From PDF",
+    "sourcePage": 34,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-35-33",
+    "topic": "Analogies",
+    "text": "Speech is to Dumb as Writing is to",
+    "options": [
+      {
+        "id": "1",
+        "text": "Blind"
+      },
+      {
+        "id": "2",
+        "text": "Dumb"
+      },
+      {
+        "id": "3",
+        "text": "Illiterate"
+      },
+      {
+        "id": "4",
+        "text": "Uneducated"
+      },
+      {
+        "id": "5",
+        "text": "Foolish"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "The test pairs an inability to speak with an inability to write; “illiterate” is the closest offered choice.",
+    "sourceType": "From PDF",
+    "sourcePage": 35,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-56-37",
+    "topic": "Number patterns",
+    "text": "If 3 × 2 = 94, 4 × 1 = 161, 4 × 5 = 1625, 9 × 8 = 8164, and 7 × 6 = 4936, then 2 × 2 = ?",
+    "options": [
+      {
+        "id": "1",
+        "text": "4884"
+      },
+      {
+        "id": "2",
+        "text": "11"
+      },
+      {
+        "id": "3",
+        "text": "44"
+      },
+      {
+        "id": "4",
+        "text": "486"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Write the square of each number in order: 2 squared is 4 and 2 squared is 4, giving 44.",
+    "sourceType": "From PDF",
+    "sourcePage": 56,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-59-47",
+    "topic": "Coding",
+    "text": "If UGDC means WIFE, QFMPR means",
+    "options": [
+      {
+        "id": "1",
+        "text": "SHORT"
+      },
+      {
+        "id": "2",
+        "text": "SHARP"
+      },
+      {
+        "id": "3",
+        "text": "QUICK"
+      },
+      {
+        "id": "4",
+        "text": "SHORE"
+      },
+      {
+        "id": "5",
+        "text": "RIVAL"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Move each letter forward two places: Q F M P R becomes S H O R T.",
+    "sourceType": "From PDF",
+    "sourcePage": 59,
+    "answerKeyPage": 62,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-32-21",
+    "topic": "Visual series",
+    "text": "Which numbered figure comes next in the series?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Figure 1"
+      },
+      {
+        "id": "2",
+        "text": "Figure 2"
+      },
+      {
+        "id": "3",
+        "text": "Figure 3"
+      },
+      {
+        "id": "4",
+        "text": "Figure 4"
+      },
+      {
+        "id": "5",
+        "text": "Figure 5"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "A semicircle is added to the next side and the previous semicircle is then removed. After the right and top pair, only the top semicircle remains.",
+    "sourceType": "From PDF",
+    "sourcePage": 32,
+    "answerKeyPage": 62,
+    "image": "/oir/c21.png",
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-76",
+    "topic": "Dictionary order",
+    "text": "Which word will come last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Conduct"
+      },
+      {
+        "id": "2",
+        "text": "Condemn"
+      },
+      {
+        "id": "3",
+        "text": "Condition"
+      },
+      {
+        "id": "4",
+        "text": "Confide"
+      },
+      {
+        "id": "5",
+        "text": "Confirm"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "Confirm follows Confide and the Con-d words alphabetically.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 27,
+    "answerKeyPage": 37,
+    "sourceQuestion": 76,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-77",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Copper"
+      },
+      {
+        "id": "2",
+        "text": "Iron"
+      },
+      {
+        "id": "3",
+        "text": "Brass"
+      },
+      {
+        "id": "4",
+        "text": "Aluminium"
+      },
+      {
+        "id": "5",
+        "text": "Zinc"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Brass is an alloy; the other choices are metallic elements.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 27,
+    "answerKeyPage": 37,
+    "sourceQuestion": 77,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-78",
+    "topic": "Analogies",
+    "text": "Doctor is to Hospital as Teacher is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Student"
+      },
+      {
+        "id": "2",
+        "text": "Book"
+      },
+      {
+        "id": "3",
+        "text": "School"
+      },
+      {
+        "id": "4",
+        "text": "Chalk"
+      },
+      {
+        "id": "5",
+        "text": "Principal"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "A hospital is a workplace of a doctor, as a school is a workplace of a teacher.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 27,
+    "answerKeyPage": 37,
+    "sourceQuestion": 78,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-80",
+    "topic": "Coding",
+    "text": "If CAT is coded as 3120, how is DOG coded?",
+    "options": [
+      {
+        "id": "1",
+        "text": "4157"
+      },
+      {
+        "id": "2",
+        "text": "4158"
+      },
+      {
+        "id": "3",
+        "text": "4147"
+      },
+      {
+        "id": "4",
+        "text": "3157"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Use alphabetical positions: D = 4, O = 15, G = 7.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 27,
+    "answerKeyPage": 37,
+    "sourceQuestion": 80,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-81",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "January"
+      },
+      {
+        "id": "2",
+        "text": "March"
+      },
+      {
+        "id": "3",
+        "text": "May"
+      },
+      {
+        "id": "4",
+        "text": "June"
+      },
+      {
+        "id": "5",
+        "text": "August"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "June has 30 days; the other listed months have 31.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 27,
+    "answerKeyPage": 37,
+    "sourceQuestion": 81,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-82",
+    "topic": "Direction sense",
+    "text": "A man walks 5 km South, turns left and walks 3 km, then turns left again and walks 5 km. How far is he from the starting point?",
+    "options": [
+      {
+        "id": "1",
+        "text": "5 km"
+      },
+      {
+        "id": "2",
+        "text": "3 km"
+      },
+      {
+        "id": "3",
+        "text": "8 km"
+      },
+      {
+        "id": "4",
+        "text": "10 km"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "The two 5 km segments cancel; he finishes 3 km east of the start.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 28,
+    "answerKeyPage": 37,
+    "sourceQuestion": 82,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-84",
+    "topic": "Analogies",
+    "text": "Pen is to Write as Knife is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Sharp"
+      },
+      {
+        "id": "2",
+        "text": "Steel"
+      },
+      {
+        "id": "3",
+        "text": "Cut"
+      },
+      {
+        "id": "4",
+        "text": "Vegetable"
+      },
+      {
+        "id": "5",
+        "text": "Handle"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "A pen is used to write and a knife is used to cut.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 28,
+    "answerKeyPage": 37,
+    "sourceQuestion": 84,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-85",
+    "topic": "Odd one out",
+    "text": "Which number does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "27"
+      },
+      {
+        "id": "2",
+        "text": "64"
+      },
+      {
+        "id": "3",
+        "text": "125"
+      },
+      {
+        "id": "4",
+        "text": "144"
+      },
+      {
+        "id": "5",
+        "text": "216"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "27, 64, 125 and 216 are cubes; 144 is not.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 28,
+    "answerKeyPage": 37,
+    "sourceQuestion": 85,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-86",
+    "topic": "Family relations",
+    "text": "Pointing to a photograph, a man said, “He is the son of my father’s only son.” How is the boy in the photograph related to the man?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Brother"
+      },
+      {
+        "id": "2",
+        "text": "Nephew"
+      },
+      {
+        "id": "3",
+        "text": "Son"
+      },
+      {
+        "id": "4",
+        "text": "Cousin"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "The man is his father’s only son, so the boy is his son.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 28,
+    "answerKeyPage": 37,
+    "sourceQuestion": 86,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-88",
+    "topic": "Arithmetic",
+    "text": "A train 150 meters long passes a telegraph pole in 15 seconds. What is its speed in km/hr?",
+    "options": [
+      {
+        "id": "1",
+        "text": "30 km/hr"
+      },
+      {
+        "id": "2",
+        "text": "36 km/hr"
+      },
+      {
+        "id": "3",
+        "text": "40 km/hr"
+      },
+      {
+        "id": "4",
+        "text": "45 km/hr"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "150 ÷ 15 = 10 m/s, or 36 km/h.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 28,
+    "answerKeyPage": 37,
+    "sourceQuestion": 88,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-90",
+    "topic": "Analogies",
+    "text": "Day is to Night as Truth is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Honest"
+      },
+      {
+        "id": "2",
+        "text": "Falsehood"
+      },
+      {
+        "id": "3",
+        "text": "Fact"
+      },
+      {
+        "id": "4",
+        "text": "Justice"
+      },
+      {
+        "id": "5",
+        "text": "Trust"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Day and night contrast, as do truth and falsehood.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 29,
+    "answerKeyPage": 37,
+    "sourceQuestion": 90,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-91",
+    "topic": "Arithmetic",
+    "text": "If 5 men can build a wall in 12 days, how many days will 6 men take to build the same wall?",
+    "options": [
+      {
+        "id": "1",
+        "text": "8 days"
+      },
+      {
+        "id": "2",
+        "text": "10 days"
+      },
+      {
+        "id": "3",
+        "text": "14 days"
+      },
+      {
+        "id": "4",
+        "text": "15 days"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "The work is 5 × 12 = 60 person-days; 60 ÷ 6 = 10 days.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 29,
+    "answerKeyPage": 37,
+    "sourceQuestion": 91,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-92",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Square"
+      },
+      {
+        "id": "2",
+        "text": "Triangle"
+      },
+      {
+        "id": "3",
+        "text": "Circle"
+      },
+      {
+        "id": "4",
+        "text": "Rectangle"
+      },
+      {
+        "id": "5",
+        "text": "Cube"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "A cube is three-dimensional; the other listed shapes are two-dimensional.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 29,
+    "answerKeyPage": 37,
+    "sourceQuestion": 92,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-93",
+    "topic": "Dictionary order",
+    "text": "Which word will come first in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Stream"
+      },
+      {
+        "id": "2",
+        "text": "Street"
+      },
+      {
+        "id": "3",
+        "text": "Strength"
+      },
+      {
+        "id": "4",
+        "text": "Strange"
+      },
+      {
+        "id": "5",
+        "text": "Stretch"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Strange starts with Stra; the other words start with Stre.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 29,
+    "answerKeyPage": 37,
+    "sourceQuestion": 93,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-94",
+    "topic": "Number series",
+    "text": "Complete the series: 1, 4, 9, 16, 25, 36, ___.",
+    "options": [
+      {
+        "id": "1",
+        "text": "42"
+      },
+      {
+        "id": "2",
+        "text": "48"
+      },
+      {
+        "id": "3",
+        "text": "49"
+      },
+      {
+        "id": "4",
+        "text": "64"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "The series consists of consecutive squares, so the next is 7² = 49.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 29,
+    "answerKeyPage": 37,
+    "sourceQuestion": 94,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-95",
+    "topic": "Analogies",
+    "text": "Bird is to Fly as Fish is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Water"
+      },
+      {
+        "id": "2",
+        "text": "Gill"
+      },
+      {
+        "id": "3",
+        "text": "Swim"
+      },
+      {
+        "id": "4",
+        "text": "Fin"
+      },
+      {
+        "id": "5",
+        "text": "River"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Flying is a mode of movement of a bird; swimming is a mode of movement of a fish.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 29,
+    "answerKeyPage": 37,
+    "sourceQuestion": 95,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-96",
+    "topic": "Coding",
+    "text": "If NORTH is coded as OPSUI, how is SOUTH coded?",
+    "options": [
+      {
+        "id": "1",
+        "text": "TPVUI"
+      },
+      {
+        "id": "2",
+        "text": "TPVUJ"
+      },
+      {
+        "id": "3",
+        "text": "TQVUI"
+      },
+      {
+        "id": "4",
+        "text": "UPVUI"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Shift each letter forward one place: SOUTH becomes TPVUI.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 30,
+    "answerKeyPage": 37,
+    "sourceQuestion": 96,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-98",
+    "topic": "Direction sense",
+    "text": "A clock shows 4:30. If the minute hand points East, in which direction does the hour hand point?",
+    "options": [
+      {
+        "id": "1",
+        "text": "North"
+      },
+      {
+        "id": "2",
+        "text": "North-East"
+      },
+      {
+        "id": "3",
+        "text": "North-West"
+      },
+      {
+        "id": "4",
+        "text": "South-East"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "At 4:30 the hands are 45 degrees apart; with 6 pointing east, the hour hand points north-east.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 30,
+    "answerKeyPage": 37,
+    "sourceQuestion": 98,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-100",
+    "topic": "Analogies",
+    "text": "Ocean is to Water as Glacier is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Mountain"
+      },
+      {
+        "id": "2",
+        "text": "Cold"
+      },
+      {
+        "id": "3",
+        "text": "Ice"
+      },
+      {
+        "id": "4",
+        "text": "Snow"
+      },
+      {
+        "id": "5",
+        "text": "River"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "An ocean consists of water, while a glacier consists primarily of ice.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 30,
+    "answerKeyPage": 37,
+    "sourceQuestion": 100,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-101",
+    "topic": "Number series",
+    "text": "Find the missing number in the series: 3, 9, 27, 81, ___.",
+    "options": [
+      {
+        "id": "1",
+        "text": "162"
+      },
+      {
+        "id": "2",
+        "text": "243"
+      },
+      {
+        "id": "3",
+        "text": "324"
+      },
+      {
+        "id": "4",
+        "text": "216"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Each term is three times the preceding term: 81 × 3 = 243.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 30,
+    "answerKeyPage": 37,
+    "sourceQuestion": 101,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-102",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Rose"
+      },
+      {
+        "id": "2",
+        "text": "Lotus"
+      },
+      {
+        "id": "3",
+        "text": "Lily"
+      },
+      {
+        "id": "4",
+        "text": "Marigold"
+      },
+      {
+        "id": "5",
+        "text": "Banyan"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "Banyan is a tree; the others are commonly named flowers.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 30,
+    "answerKeyPage": 37,
+    "sourceQuestion": 102,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-104",
+    "topic": "Logical reasoning",
+    "text": "If A is taller than B, and B is taller than C, who is the shortest?",
+    "options": [
+      {
+        "id": "1",
+        "text": "A"
+      },
+      {
+        "id": "2",
+        "text": "B"
+      },
+      {
+        "id": "3",
+        "text": "C"
+      },
+      {
+        "id": "4",
+        "text": "Cannot be determined"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "A > B > C in height, so C is shortest.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 31,
+    "answerKeyPage": 37,
+    "sourceQuestion": 104,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-105",
+    "topic": "Analogies",
+    "text": "Eye is to See as Ear is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Sound"
+      },
+      {
+        "id": "2",
+        "text": "Hear"
+      },
+      {
+        "id": "3",
+        "text": "Music"
+      },
+      {
+        "id": "4",
+        "text": "Noise"
+      },
+      {
+        "id": "5",
+        "text": "Head"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Seeing is a function of the eye, and hearing is a function of the ear.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 31,
+    "answerKeyPage": 37,
+    "sourceQuestion": 105,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-106",
+    "topic": "Arithmetic",
+    "text": "What is 15% of 400?",
+    "options": [
+      {
+        "id": "1",
+        "text": "45"
+      },
+      {
+        "id": "2",
+        "text": "50"
+      },
+      {
+        "id": "3",
+        "text": "60"
+      },
+      {
+        "id": "4",
+        "text": "75"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "0.15 × 400 = 60.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 31,
+    "answerKeyPage": 37,
+    "sourceQuestion": 106,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-108",
+    "topic": "Letter patterns",
+    "text": "Which group of letters does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "ACE"
+      },
+      {
+        "id": "2",
+        "text": "GIK"
+      },
+      {
+        "id": "3",
+        "text": "MOQ"
+      },
+      {
+        "id": "4",
+        "text": "PRU"
+      },
+      {
+        "id": "5",
+        "text": "UWY"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "PRU advances by two then three letters; the other groups advance by two each time.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 31,
+    "answerKeyPage": 37,
+    "sourceQuestion": 108,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-109",
+    "topic": "Analogies",
+    "text": "Book is to Author as Statue is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Mason"
+      },
+      {
+        "id": "2",
+        "text": "Sculptor"
+      },
+      {
+        "id": "3",
+        "text": "Painter"
+      },
+      {
+        "id": "4",
+        "text": "Architect"
+      },
+      {
+        "id": "5",
+        "text": "Carpenter"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "An author creates a book, as a sculptor creates a statue.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 31,
+    "answerKeyPage": 37,
+    "sourceQuestion": 109,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-110",
+    "topic": "Dictionary order",
+    "text": "Which word will come last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Victory"
+      },
+      {
+        "id": "2",
+        "text": "Virtue"
+      },
+      {
+        "id": "3",
+        "text": "Vision"
+      },
+      {
+        "id": "4",
+        "text": "Village"
+      },
+      {
+        "id": "5",
+        "text": "Violent"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Vision follows Victory, Village, Violent and Virtue alphabetically.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 31,
+    "answerKeyPage": 37,
+    "sourceQuestion": 110,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-55",
+    "topic": "Word relationships",
+    "text": "Which pair of words does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Light - Dark"
+      },
+      {
+        "id": "2",
+        "text": "Move - Stay"
+      },
+      {
+        "id": "3",
+        "text": "Lengthy - Short"
+      },
+      {
+        "id": "4",
+        "text": "Remote - Far"
+      },
+      {
+        "id": "5",
+        "text": "Sad - Glad"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Remote and far are synonyms; the other pairs are opposites.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 9,
+    "answerKeyPage": 33,
+    "sourceQuestion": 55,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-56",
+    "topic": "Analogies",
+    "text": "Rationality is to Man as Heat is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Temperature"
+      },
+      {
+        "id": "2",
+        "text": "Fan"
+      },
+      {
+        "id": "3",
+        "text": "Radiation"
+      },
+      {
+        "id": "4",
+        "text": "Sun"
+      },
+      {
+        "id": "5",
+        "text": "Summer"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Rationality is associated with humans, as heat is associated with the sun.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 9,
+    "answerKeyPage": 33,
+    "sourceQuestion": 56,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-59",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Plant"
+      },
+      {
+        "id": "2",
+        "text": "Tree"
+      },
+      {
+        "id": "3",
+        "text": "Branch"
+      },
+      {
+        "id": "4",
+        "text": "Bush"
+      },
+      {
+        "id": "5",
+        "text": "Shrub"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "A branch is part of a plant; the others name whole plants or plant categories.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 9,
+    "answerKeyPage": 33,
+    "sourceQuestion": 59,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-77",
+    "topic": "Direction sense",
+    "text": "I drove West for two kilometers, then turned right and drove North for half a kilometer, then turned right again and drove two kilometers. How far am I from the starting point?",
+    "options": [
+      {
+        "id": "1",
+        "text": "1/2 Kilometer"
+      },
+      {
+        "id": "2",
+        "text": "1 Kilometer"
+      },
+      {
+        "id": "3",
+        "text": "2 Kilometers"
+      },
+      {
+        "id": "4",
+        "text": "3 Kilometers"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "The westward and eastward journeys cancel, leaving half a kilometer north.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 12,
+    "answerKeyPage": 34,
+    "sourceQuestion": 77,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-84",
+    "topic": "Verbal reasoning",
+    "text": "“Man is a social animal.” Which meaning is correct?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Animals are closely related to human beings."
+      },
+      {
+        "id": "2",
+        "text": "Man is the finest of god among animals."
+      },
+      {
+        "id": "3",
+        "text": "Man cannot be an island unto himself."
+      },
+      {
+        "id": "4",
+        "text": "Man cannot live without the society of animals."
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "The proverb means people live in and depend on society.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 13,
+    "answerKeyPage": 34,
+    "sourceQuestion": 84,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-89",
+    "topic": "Verbal reasoning",
+    "text": "“Change is an inevitable fact.” Which meaning is correct?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Variety is the spice of life."
+      },
+      {
+        "id": "2",
+        "text": "Change is the law of nature."
+      },
+      {
+        "id": "3",
+        "text": "Changing things appear to be more true."
+      },
+      {
+        "id": "4",
+        "text": "One must change with the world."
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Inevitable change is expressed by “Change is the law of nature.”",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 14,
+    "answerKeyPage": 34,
+    "sourceQuestion": 89,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-91",
+    "topic": "Arithmetic",
+    "text": "A deposited money with B. B added 20% and deposited the total with C, who received 720 rupees. What was A’s deposit?",
+    "options": [
+      {
+        "id": "1",
+        "text": "800"
+      },
+      {
+        "id": "2",
+        "text": "600"
+      },
+      {
+        "id": "3",
+        "text": "700"
+      },
+      {
+        "id": "4",
+        "text": "620"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "720 ÷ 1.2 = 600 rupees.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 14,
+    "answerKeyPage": 34,
+    "sourceQuestion": 91,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-92",
+    "topic": "Logical reasoning",
+    "text": "A garden has seven trees. Two fruit from 17 April to 20 September, three from 21 May to 19 December, and two from 1 January to 16 May. How many bear fruit on 11 May?",
+    "options": [
+      {
+        "id": "1",
+        "text": "3"
+      },
+      {
+        "id": "2",
+        "text": "2"
+      },
+      {
+        "id": "3",
+        "text": "4"
+      },
+      {
+        "id": "4",
+        "text": "6"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "The first two and the final two are in season on 11 May, giving four.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 14,
+    "answerKeyPage": 34,
+    "sourceQuestion": 92,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-101",
+    "topic": "Dictionary order",
+    "text": "Which word will come last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Unadapted"
+      },
+      {
+        "id": "2",
+        "text": "Transit"
+      },
+      {
+        "id": "3",
+        "text": "Wish"
+      },
+      {
+        "id": "4",
+        "text": "Yawn"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Yawn begins with Y, after T, U and W.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 16,
+    "answerKeyPage": 34,
+    "sourceQuestion": 101,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-103",
+    "topic": "Dictionary order",
+    "text": "Which word will come last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Nod"
+      },
+      {
+        "id": "2",
+        "text": "Open"
+      },
+      {
+        "id": "3",
+        "text": "React"
+      },
+      {
+        "id": "4",
+        "text": "Wedge"
+      },
+      {
+        "id": "5",
+        "text": "Urge"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Wedge begins with W, after N, O, R and U.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 16,
+    "answerKeyPage": 35,
+    "sourceQuestion": 103,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-105",
+    "topic": "Analogies",
+    "text": "March is to January as Three is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "One"
+      },
+      {
+        "id": "2",
+        "text": "Two"
+      },
+      {
+        "id": "3",
+        "text": "Zero"
+      },
+      {
+        "id": "4",
+        "text": "Four"
+      },
+      {
+        "id": "5",
+        "text": "Five"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "March is two months after January, as three is two greater than one.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 16,
+    "answerKeyPage": 35,
+    "sourceQuestion": 105,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-111",
+    "topic": "Analogies",
+    "text": "Cheerful is to Lively as Shining is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Light"
+      },
+      {
+        "id": "2",
+        "text": "Bright"
+      },
+      {
+        "id": "3",
+        "text": "Burning"
+      },
+      {
+        "id": "4",
+        "text": "Smooth"
+      },
+      {
+        "id": "5",
+        "text": "Living"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Cheerful and lively are similar in meaning, as are shining and bright.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 17,
+    "answerKeyPage": 35,
+    "sourceQuestion": 111,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-112",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Good"
+      },
+      {
+        "id": "2",
+        "text": "Brave"
+      },
+      {
+        "id": "3",
+        "text": "Valiant"
+      },
+      {
+        "id": "4",
+        "text": "Courageous"
+      },
+      {
+        "id": "5",
+        "text": "Daring"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "The other words describe bravery; good is broader.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 17,
+    "answerKeyPage": 35,
+    "sourceQuestion": 112,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-113",
+    "topic": "Analogies",
+    "text": "Make is to Break as Collect is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Destroy"
+      },
+      {
+        "id": "2",
+        "text": "Waste"
+      },
+      {
+        "id": "3",
+        "text": "Leave"
+      },
+      {
+        "id": "4",
+        "text": "Distribute"
+      },
+      {
+        "id": "5",
+        "text": "Subscribe"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Make contrasts with break, while collect contrasts with distribute.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 17,
+    "answerKeyPage": 35,
+    "sourceQuestion": 113,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-115",
+    "topic": "Letter patterns",
+    "text": "God is to Dog as Pot is to:",
+    "options": [
+      {
+        "id": "1",
+        "text": "Water"
+      },
+      {
+        "id": "2",
+        "text": "Clay"
+      },
+      {
+        "id": "3",
+        "text": "Bottom"
+      },
+      {
+        "id": "4",
+        "text": "Top"
+      },
+      {
+        "id": "5",
+        "text": "Pit"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Reverse the letters: GOD becomes DOG and POT becomes TOP.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 18,
+    "answerKeyPage": 35,
+    "sourceQuestion": 115,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-119",
+    "topic": "Word relationships",
+    "text": "Which pair of words does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Active - Brisk"
+      },
+      {
+        "id": "2",
+        "text": "Custom - Fashion"
+      },
+      {
+        "id": "3",
+        "text": "Dingy - Bright"
+      },
+      {
+        "id": "4",
+        "text": "Due - Proper"
+      },
+      {
+        "id": "5",
+        "text": "Evict - Eject"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Dingy and bright contrast; the other pairs have similar meanings.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 18,
+    "answerKeyPage": 35,
+    "sourceQuestion": 119,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-173",
+    "topic": "Arithmetic",
+    "text": "Add: 493 + 325 = ___.",
+    "options": [
+      {
+        "id": "1",
+        "text": "818"
+      },
+      {
+        "id": "2",
+        "text": "828"
+      },
+      {
+        "id": "3",
+        "text": "718"
+      },
+      {
+        "id": "4",
+        "text": "808"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "493 + 325 = 818.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 26,
+    "answerKeyPage": 37,
+    "sourceQuestion": 73,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-174",
+    "topic": "Arithmetic",
+    "text": "Subtract: 2867 − 2645 = ___.",
+    "options": [
+      {
+        "id": "1",
+        "text": "212"
+      },
+      {
+        "id": "2",
+        "text": "222"
+      },
+      {
+        "id": "3",
+        "text": "232"
+      },
+      {
+        "id": "4",
+        "text": "202"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "2867 − 2645 = 222.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 26,
+    "answerKeyPage": 37,
+    "sourceQuestion": 74,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "extract-set1to5-175",
+    "topic": "Arithmetic",
+    "text": "Subtract: 6971 − 2282 = ___.",
+    "options": [
+      {
+        "id": "1",
+        "text": "4689"
+      },
+      {
+        "id": "2",
+        "text": "4789"
+      },
+      {
+        "id": "3",
+        "text": "4589"
+      },
+      {
+        "id": "4",
+        "text": "4679"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "6971 − 2282 = 4689.",
+    "sourceType": "From PDF",
+    "sourceDocument": "Extracted Questions & Options",
+    "sourcePage": 26,
+    "answerKeyPage": 37,
+    "sourceQuestion": 75,
+    "answerKeyStatus": "Matched source key"
+  },
+  {
+    "id": "pdf-814-29",
+    "topic": "Analogies",
+    "text": "Thumb is to hand as toe is to",
+    "options": [
+      {
+        "id": "1",
+        "text": "LEG"
+      },
+      {
+        "id": "2",
+        "text": "ARM"
+      },
+      {
+        "id": "3",
+        "text": "FOOT"
+      },
+      {
+        "id": "4",
+        "text": "HEEL"
+      },
+      {
+        "id": "5",
+        "text": "LIMB"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "A thumb is part of a hand, as a toe is part of a foot.",
+    "sourceType": "From PDF",
+    "sourcePage": 814,
+    "printedQuestion": 29,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-814-30",
+    "topic": "Dictionary order",
+    "text": "Find the word which will come last in the dictionary.",
+    "options": [
+      {
+        "id": "1",
+        "text": "EVENT"
+      },
+      {
+        "id": "2",
+        "text": "EVIL"
+      },
+      {
+        "id": "3",
+        "text": "EVERY"
+      },
+      {
+        "id": "4",
+        "text": "EVIDENT"
+      },
+      {
+        "id": "5",
+        "text": "EVOKE"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "EVOKE follows the other words alphabetically because O follows E and I after EV.",
+    "sourceType": "From PDF",
+    "sourcePage": 814,
+    "printedQuestion": 30,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-814-31",
+    "topic": "Word rearrangement",
+    "text": "Find the second letter of the rearranged word: O M M E E C C N is the same as begin.",
+    "options": [
+      {
+        "id": "1",
+        "text": "O"
+      },
+      {
+        "id": "2",
+        "text": "M"
+      },
+      {
+        "id": "3",
+        "text": "E"
+      },
+      {
+        "id": "4",
+        "text": "C"
+      },
+      {
+        "id": "5",
+        "text": "N"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "The rearranged word is COMMENCE; its second letter is O.",
+    "sourceType": "From PDF",
+    "sourcePage": 814,
+    "printedQuestion": 31,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-814-32",
+    "topic": "Sentence arrangement",
+    "text": "Find the number of the last word of the rearranged sentence: 1 honesty, 2 noted, 3 is, 4 his, 5 for, 6 he.",
+    "options": [
+      {
+        "id": "1",
+        "text": "1"
+      },
+      {
+        "id": "2",
+        "text": "4"
+      },
+      {
+        "id": "3",
+        "text": "2"
+      },
+      {
+        "id": "4",
+        "text": "5"
+      },
+      {
+        "id": "5",
+        "text": "6"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "The sentence is “He is noted for his honesty”; honesty is numbered 1.",
+    "sourceType": "From PDF",
+    "sourcePage": 814,
+    "printedQuestion": 32,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-815-34",
+    "topic": "Number series",
+    "text": "Which number does not fit in the principle followed? 3, 9, 27, 81, 243, 723, 2187.",
+    "options": [
+      {
+        "id": "1",
+        "text": "27"
+      },
+      {
+        "id": "2",
+        "text": "81"
+      },
+      {
+        "id": "3",
+        "text": "243"
+      },
+      {
+        "id": "4",
+        "text": "723"
+      },
+      {
+        "id": "5",
+        "text": "2187"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Each term should be three times the preceding term; 243 × 3 = 729, not 723.",
+    "sourceType": "From PDF",
+    "sourcePage": 815,
+    "printedQuestion": 34,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-815-35",
+    "topic": "Odd one out",
+    "text": "Find the word which does not belong to the same class as the others.",
+    "options": [
+      {
+        "id": "1",
+        "text": "IMPROVE"
+      },
+      {
+        "id": "2",
+        "text": "MAR"
+      },
+      {
+        "id": "3",
+        "text": "REFINE"
+      },
+      {
+        "id": "4",
+        "text": "RECTIFY"
+      },
+      {
+        "id": "5",
+        "text": "MEND"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Mar means damage or spoil; the other words refer to improvement or repair.",
+    "sourceType": "From PDF",
+    "sourcePage": 815,
+    "printedQuestion": 35,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-815-36",
+    "topic": "Letter patterns",
+    "text": "Find the group of letters which does not belong to the same class as the others.",
+    "options": [
+      {
+        "id": "1",
+        "text": "HIGJ"
+      },
+      {
+        "id": "2",
+        "text": "UVTW"
+      },
+      {
+        "id": "3",
+        "text": "MNLO"
+      },
+      {
+        "id": "4",
+        "text": "CDBE"
+      },
+      {
+        "id": "5",
+        "text": "ONMP"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "The first four groups follow relative letter positions 0, +1, −1, +2; ONMP does not.",
+    "sourceType": "From PDF",
+    "sourcePage": 815,
+    "printedQuestion": 36,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-815-38",
+    "topic": "Coding",
+    "text": "If SXZW is coded as 8314, then RUTY will be coded as",
+    "options": [
+      {
+        "id": "1",
+        "text": "9627"
+      },
+      {
+        "id": "2",
+        "text": "9672"
+      },
+      {
+        "id": "3",
+        "text": "6927"
+      },
+      {
+        "id": "4",
+        "text": "6972"
+      },
+      {
+        "id": "5",
+        "text": "9762"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Each letter maps to its reverse alphabet position: R=9, U=6, T=7 and Y=2.",
+    "sourceType": "From PDF",
+    "sourcePage": 815,
+    "printedQuestion": 38,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-817-41",
+    "topic": "Logical reasoning",
+    "text": "All horses are quadrupeds. But dogs are not horses. Therefore, which one of the following statements is correct?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Dogs may or may not be quadrupeds."
+      },
+      {
+        "id": "2",
+        "text": "Dogs are quadrupeds."
+      },
+      {
+        "id": "3",
+        "text": "Dogs are not quadrupeds."
+      },
+      {
+        "id": "4",
+        "text": "All quadrupeds are horses."
+      },
+      {
+        "id": "5",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "The premises do not determine whether dogs are quadrupeds.",
+    "sourceType": "From PDF",
+    "sourcePage": 817,
+    "printedQuestion": 41,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-817-42",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. All other rules remain the same. What is 729 − 9 × 15 + 9 ÷ 152?",
+    "options": [
+      {
+        "id": "1",
+        "text": "642"
+      },
+      {
+        "id": "2",
+        "text": "194"
+      },
+      {
+        "id": "3",
+        "text": "98"
+      },
+      {
+        "id": "4",
+        "text": "37"
+      },
+      {
+        "id": "5",
+        "text": "18"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Replace the signs and apply standard precedence: 729 ÷ 9 − 15 × 9 + 152 = 98.",
+    "sourceType": "From PDF",
+    "sourcePage": 817,
+    "printedQuestion": 42,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-817-43",
+    "topic": "Analogies",
+    "text": "Find the two words that complete the sentence: ___ is to tree as grape is to ___. Candidates: (i) bird, (ii) greenery, (iii) apple, (iv) garden, (v) shade; (a) water, (b) vine, (c) sweet, (d) ripe, (e) bush.",
+    "options": [
+      {
+        "id": "1",
+        "text": "ii, c"
+      },
+      {
+        "id": "2",
+        "text": "i, b"
+      },
+      {
+        "id": "3",
+        "text": "iii, b"
+      },
+      {
+        "id": "4",
+        "text": "v, a"
+      },
+      {
+        "id": "5",
+        "text": "iii, a"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "An apple grows on a tree, as a grape grows on a vine.",
+    "sourceType": "From PDF",
+    "sourcePage": 817,
+    "printedQuestion": 43,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-817-44",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. All other rules remain the same. What is 22 + 17 × 3145 − 85 ÷ 12 × 304?",
+    "options": [
+      {
+        "id": "1",
+        "text": "47"
+      },
+      {
+        "id": "2",
+        "text": "45"
+      },
+      {
+        "id": "3",
+        "text": "127"
+      },
+      {
+        "id": "4",
+        "text": "347"
+      },
+      {
+        "id": "5",
+        "text": "707"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Replace the signs: 22 × 17 − 3145 ÷ 85 + 12 − 304 = 45.",
+    "sourceType": "From PDF",
+    "sourcePage": 817,
+    "printedQuestion": 44,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-810-17",
+    "topic": "Odd one out",
+    "text": "Which one of the following words does not belong to the same class as the other?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Psychology"
+      },
+      {
+        "id": "2",
+        "text": "Physiology"
+      },
+      {
+        "id": "3",
+        "text": "Ecology"
+      },
+      {
+        "id": "4",
+        "text": "Geology"
+      },
+      {
+        "id": "5",
+        "text": "Apology"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "Apology is not a field of scientific study; the other choices are disciplines.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 17,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-810-19",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 12 + 9 ÷ 108 − 6 × 37?",
+    "options": [
+      {
+        "id": "1",
+        "text": "144"
+      },
+      {
+        "id": "2",
+        "text": "107"
+      },
+      {
+        "id": "3",
+        "text": "89"
+      },
+      {
+        "id": "4",
+        "text": "113"
+      },
+      {
+        "id": "5",
+        "text": "98"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Replace the signs: 12 × 9 + 108 ÷ 6 − 37 = 89.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 19,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-810-20",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 391 − 17 × 19 + 13 ÷ 293?",
+    "options": [
+      {
+        "id": "1",
+        "text": "89"
+      },
+      {
+        "id": "2",
+        "text": "88"
+      },
+      {
+        "id": "3",
+        "text": "79"
+      },
+      {
+        "id": "4",
+        "text": "78"
+      },
+      {
+        "id": "5",
+        "text": "69"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "Replace the signs: 391 ÷ 17 − 19 × 13 + 293 = 69.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 20,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-810-21",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 354 ÷ 15 + 9 × 975 − 39?",
+    "options": [
+      {
+        "id": "1",
+        "text": "454"
+      },
+      {
+        "id": "2",
+        "text": "453"
+      },
+      {
+        "id": "3",
+        "text": "464"
+      },
+      {
+        "id": "4",
+        "text": "474"
+      },
+      {
+        "id": "5",
+        "text": "473"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Replace the signs: 354 + 15 × 9 − 975 ÷ 39 = 464.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 21,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-810-22",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 42 + 68 × 39 ÷ 396 − 18?",
+    "options": [
+      {
+        "id": "1",
+        "text": "2789"
+      },
+      {
+        "id": "2",
+        "text": "2800"
+      },
+      {
+        "id": "3",
+        "text": "2839"
+      },
+      {
+        "id": "4",
+        "text": "2399"
+      },
+      {
+        "id": "5",
+        "text": "2879"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Replace the signs: 42 × 68 − 39 + 396 ÷ 18 = 2839.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 22,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-804-5",
+    "topic": "Number series",
+    "text": "Which choice indicates the two numbers that will come next in the series: 1, 6, 12, 19, __, __?",
+    "options": [
+      {
+        "id": "1",
+        "text": "35, 24"
+      },
+      {
+        "id": "2",
+        "text": "27, 28"
+      },
+      {
+        "id": "3",
+        "text": "27, 36"
+      },
+      {
+        "id": "4",
+        "text": "28, 24"
+      },
+      {
+        "id": "5",
+        "text": "27, 24"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "The increments are 5, 6, 7, 8 and 9, giving 27 and 36.",
+    "sourceType": "From PDF",
+    "sourcePage": 804,
+    "printedQuestion": 5,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-804-6",
+    "topic": "Letter series",
+    "text": "Which choice indicates the two letters that will come next in the series: A, B, O, E, F, O, I, J, O, __, __?",
+    "options": [
+      {
+        "id": "1",
+        "text": "M, N"
+      },
+      {
+        "id": "2",
+        "text": "L, K"
+      },
+      {
+        "id": "3",
+        "text": "L, O"
+      },
+      {
+        "id": "4",
+        "text": "K, N"
+      },
+      {
+        "id": "5",
+        "text": "L, N"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Each pair begins four letters after the preceding pair: AB, EF, IJ, MN; O separates the pairs.",
+    "sourceType": "From PDF",
+    "sourcePage": 804,
+    "printedQuestion": 6,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  },
+  {
+    "id": "pdf-819-48",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 803 − 11 × 15 + 12 ÷ 163?",
+    "options": [
+      {
+        "id": "1",
+        "text": "56"
+      },
+      {
+        "id": "2",
+        "text": "120"
+      },
+      {
+        "id": "3",
+        "text": "240"
+      },
+      {
+        "id": "4",
+        "text": "66"
+      },
+      {
+        "id": "5",
+        "text": "86"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Replace the signs: 803 ÷ 11 − 15 × 12 + 163 = 56.",
+    "sourceType": "From PDF",
+    "sourcePage": 819,
+    "printedQuestion": 48,
+    "sourceDocument": "All in ONE OIR booklet",
+    "answerKeyStatus": "Independently solved; printed key not located"
+  }
+]

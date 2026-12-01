@@ -1,0 +1,1138 @@
+[
+  {
+    "id": "pdf-2-3",
+    "topic": "Number comparison",
+    "text": "Write the number of the choice containing the last digit of the smallest number: 564321, 365214, 615342, 146235.",
+    "options": [
+      {
+        "id": "1",
+        "text": "5"
+      },
+      {
+        "id": "2",
+        "text": "2"
+      },
+      {
+        "id": "3",
+        "text": "1"
+      },
+      {
+        "id": "4",
+        "text": "4"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "146235 is the smallest number and its last digit is 5.",
+    "sourceType": "From PDF",
+    "sourcePage": 2,
+    "printedQuestion": 3,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-814-29",
+    "topic": "Analogies",
+    "text": "Thumb is to hand as toe is to",
+    "options": [
+      {
+        "id": "1",
+        "text": "LEG"
+      },
+      {
+        "id": "2",
+        "text": "ARM"
+      },
+      {
+        "id": "3",
+        "text": "FOOT"
+      },
+      {
+        "id": "4",
+        "text": "HEEL"
+      },
+      {
+        "id": "5",
+        "text": "LIMB"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "A thumb is part of a hand, as a toe is part of a foot.",
+    "sourceType": "From PDF",
+    "sourcePage": 814,
+    "printedQuestion": 29,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-814-30",
+    "topic": "Dictionary order",
+    "text": "Find the word which will come last in the dictionary.",
+    "options": [
+      {
+        "id": "1",
+        "text": "EVENT"
+      },
+      {
+        "id": "2",
+        "text": "EVIL"
+      },
+      {
+        "id": "3",
+        "text": "EVERY"
+      },
+      {
+        "id": "4",
+        "text": "EVIDENT"
+      },
+      {
+        "id": "5",
+        "text": "EVOKE"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "EVOKE follows the other words alphabetically because O follows E and I after EV.",
+    "sourceType": "From PDF",
+    "sourcePage": 814,
+    "printedQuestion": 30,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-814-31",
+    "topic": "Word rearrangement",
+    "text": "Find the second letter of the rearranged word: O M M E E C C N is the same as begin.",
+    "options": [
+      {
+        "id": "1",
+        "text": "O"
+      },
+      {
+        "id": "2",
+        "text": "M"
+      },
+      {
+        "id": "3",
+        "text": "E"
+      },
+      {
+        "id": "4",
+        "text": "C"
+      },
+      {
+        "id": "5",
+        "text": "N"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "The rearranged word is COMMENCE; its second letter is O.",
+    "sourceType": "From PDF",
+    "sourcePage": 814,
+    "printedQuestion": 31,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-814-32",
+    "topic": "Sentence arrangement",
+    "text": "Find the number of the last word of the rearranged sentence: 1 honesty, 2 noted, 3 is, 4 his, 5 for, 6 he.",
+    "options": [
+      {
+        "id": "1",
+        "text": "1"
+      },
+      {
+        "id": "2",
+        "text": "4"
+      },
+      {
+        "id": "3",
+        "text": "2"
+      },
+      {
+        "id": "4",
+        "text": "5"
+      },
+      {
+        "id": "5",
+        "text": "6"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "The sentence is “He is noted for his honesty”; honesty is numbered 1.",
+    "sourceType": "From PDF",
+    "sourcePage": 814,
+    "printedQuestion": 32,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-814-33",
+    "topic": "Number series",
+    "text": "If 10 = 4, 11 = 15, 12 = 27, 13 = 40, then 14 = ?",
+    "options": [
+      {
+        "id": "1",
+        "text": "7"
+      },
+      {
+        "id": "2",
+        "text": "28"
+      },
+      {
+        "id": "3",
+        "text": "27"
+      },
+      {
+        "id": "4",
+        "text": "54"
+      },
+      {
+        "id": "5",
+        "text": "44"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "The successive increases are 11, 12, 13, then 14, giving 54.",
+    "sourceType": "From PDF",
+    "sourcePage": 814,
+    "printedQuestion": 33,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-815-34",
+    "topic": "Number series",
+    "text": "Which number does not fit in the principle followed? 3, 9, 27, 81, 243, 723, 2187.",
+    "options": [
+      {
+        "id": "1",
+        "text": "27"
+      },
+      {
+        "id": "2",
+        "text": "81"
+      },
+      {
+        "id": "3",
+        "text": "243"
+      },
+      {
+        "id": "4",
+        "text": "723"
+      },
+      {
+        "id": "5",
+        "text": "2187"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Each term should be three times the preceding term; 243 × 3 = 729, not 723.",
+    "sourceType": "From PDF",
+    "sourcePage": 815,
+    "printedQuestion": 34,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-815-35",
+    "topic": "Odd one out",
+    "text": "Find the word which does not belong to the same class as the others.",
+    "options": [
+      {
+        "id": "1",
+        "text": "IMPROVE"
+      },
+      {
+        "id": "2",
+        "text": "MAR"
+      },
+      {
+        "id": "3",
+        "text": "REFINE"
+      },
+      {
+        "id": "4",
+        "text": "RECTIFY"
+      },
+      {
+        "id": "5",
+        "text": "MEND"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Mar means damage or spoil; the other words refer to improvement or repair.",
+    "sourceType": "From PDF",
+    "sourcePage": 815,
+    "printedQuestion": 35,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-815-36",
+    "topic": "Letter patterns",
+    "text": "Find the group of letters which does not belong to the same class as the others.",
+    "options": [
+      {
+        "id": "1",
+        "text": "HIGJ"
+      },
+      {
+        "id": "2",
+        "text": "UVTW"
+      },
+      {
+        "id": "3",
+        "text": "MNLO"
+      },
+      {
+        "id": "4",
+        "text": "CDBE"
+      },
+      {
+        "id": "5",
+        "text": "ONMP"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "The first four groups follow relative letter positions 0, +1, −1, +2; ONMP does not.",
+    "sourceType": "From PDF",
+    "sourcePage": 815,
+    "printedQuestion": 36,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-815-38",
+    "topic": "Coding",
+    "text": "If SXZW is coded as 8314, then RUTY will be coded as",
+    "options": [
+      {
+        "id": "1",
+        "text": "9627"
+      },
+      {
+        "id": "2",
+        "text": "9672"
+      },
+      {
+        "id": "3",
+        "text": "6927"
+      },
+      {
+        "id": "4",
+        "text": "6972"
+      },
+      {
+        "id": "5",
+        "text": "9762"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Each letter maps to its reverse alphabet position: R=9, U=6, T=7 and Y=2.",
+    "sourceType": "From PDF",
+    "sourcePage": 815,
+    "printedQuestion": 38,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-817-41",
+    "topic": "Logical reasoning",
+    "text": "All horses are quadrupeds. But dogs are not horses. Therefore, which one of the following statements is correct?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Dogs may or may not be quadrupeds."
+      },
+      {
+        "id": "2",
+        "text": "Dogs are quadrupeds."
+      },
+      {
+        "id": "3",
+        "text": "Dogs are not quadrupeds."
+      },
+      {
+        "id": "4",
+        "text": "All quadrupeds are horses."
+      },
+      {
+        "id": "5",
+        "text": "None of the above."
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "The premises do not determine whether dogs are quadrupeds.",
+    "sourceType": "From PDF",
+    "sourcePage": 817,
+    "printedQuestion": 41,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-817-42",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. All other rules remain the same. What is 729 − 9 × 15 + 9 ÷ 152?",
+    "options": [
+      {
+        "id": "1",
+        "text": "642"
+      },
+      {
+        "id": "2",
+        "text": "194"
+      },
+      {
+        "id": "3",
+        "text": "98"
+      },
+      {
+        "id": "4",
+        "text": "37"
+      },
+      {
+        "id": "5",
+        "text": "18"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Replace the signs and apply standard precedence: 729 ÷ 9 − 15 × 9 + 152 = 98.",
+    "sourceType": "From PDF",
+    "sourcePage": 817,
+    "printedQuestion": 42,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-817-43",
+    "topic": "Analogies",
+    "text": "Find the two words that complete the sentence: ___ is to tree as grape is to ___. Candidates: (i) bird, (ii) greenery, (iii) apple, (iv) garden, (v) shade; (a) water, (b) vine, (c) sweet, (d) ripe, (e) bush.",
+    "options": [
+      {
+        "id": "1",
+        "text": "ii, c"
+      },
+      {
+        "id": "2",
+        "text": "i, b"
+      },
+      {
+        "id": "3",
+        "text": "iii, b"
+      },
+      {
+        "id": "4",
+        "text": "v, a"
+      },
+      {
+        "id": "5",
+        "text": "iii, a"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "An apple grows on a tree, as a grape grows on a vine.",
+    "sourceType": "From PDF",
+    "sourcePage": 817,
+    "printedQuestion": 43,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-817-44",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. All other rules remain the same. What is 22 + 17 × 3145 − 85 ÷ 12 × 304?",
+    "options": [
+      {
+        "id": "1",
+        "text": "47"
+      },
+      {
+        "id": "2",
+        "text": "45"
+      },
+      {
+        "id": "3",
+        "text": "127"
+      },
+      {
+        "id": "4",
+        "text": "347"
+      },
+      {
+        "id": "5",
+        "text": "707"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Replace the signs: 22 × 17 − 3145 ÷ 85 + 12 − 304 = 45.",
+    "sourceType": "From PDF",
+    "sourcePage": 817,
+    "printedQuestion": 44,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-810-17",
+    "topic": "Odd one out",
+    "text": "Which one of the following words does not belong to the same class as the other?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Psychology"
+      },
+      {
+        "id": "2",
+        "text": "Physiology"
+      },
+      {
+        "id": "3",
+        "text": "Ecology"
+      },
+      {
+        "id": "4",
+        "text": "Geology"
+      },
+      {
+        "id": "5",
+        "text": "Apology"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "Apology is not a field of scientific study; the other choices are disciplines.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 17,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-810-18",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 5 + 100 × 15 ÷ 10 + 15 − 10?",
+    "options": [
+      {
+        "id": "1",
+        "text": "100"
+      },
+      {
+        "id": "2",
+        "text": "150"
+      },
+      {
+        "id": "3",
+        "text": "500"
+      },
+      {
+        "id": "4",
+        "text": "200"
+      },
+      {
+        "id": "5",
+        "text": "350"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Replace the signs: 5 × 100 − 15 + 10 × 15 ÷ 10 = 500.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 18,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-810-19",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 12 + 9 ÷ 108 − 6 × 37?",
+    "options": [
+      {
+        "id": "1",
+        "text": "144"
+      },
+      {
+        "id": "2",
+        "text": "107"
+      },
+      {
+        "id": "3",
+        "text": "89"
+      },
+      {
+        "id": "4",
+        "text": "113"
+      },
+      {
+        "id": "5",
+        "text": "98"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Replace the signs: 12 × 9 + 108 ÷ 6 − 37 = 89.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 19,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-810-20",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 391 − 17 × 19 + 13 ÷ 293?",
+    "options": [
+      {
+        "id": "1",
+        "text": "89"
+      },
+      {
+        "id": "2",
+        "text": "88"
+      },
+      {
+        "id": "3",
+        "text": "79"
+      },
+      {
+        "id": "4",
+        "text": "78"
+      },
+      {
+        "id": "5",
+        "text": "69"
+      }
+    ],
+    "correctOptionId": "5",
+    "explanation": "Replace the signs: 391 ÷ 17 − 19 × 13 + 293 = 69.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 20,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-810-21",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 354 ÷ 15 + 9 × 975 − 39?",
+    "options": [
+      {
+        "id": "1",
+        "text": "454"
+      },
+      {
+        "id": "2",
+        "text": "453"
+      },
+      {
+        "id": "3",
+        "text": "464"
+      },
+      {
+        "id": "4",
+        "text": "474"
+      },
+      {
+        "id": "5",
+        "text": "473"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Replace the signs: 354 + 15 × 9 − 975 ÷ 39 = 464.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 21,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-810-22",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 42 + 68 × 39 ÷ 396 − 18?",
+    "options": [
+      {
+        "id": "1",
+        "text": "2789"
+      },
+      {
+        "id": "2",
+        "text": "2800"
+      },
+      {
+        "id": "3",
+        "text": "2839"
+      },
+      {
+        "id": "4",
+        "text": "2399"
+      },
+      {
+        "id": "5",
+        "text": "2879"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Replace the signs: 42 × 68 − 39 + 396 ÷ 18 = 2839.",
+    "sourceType": "From PDF",
+    "sourcePage": 810,
+    "printedQuestion": 22,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-804-5",
+    "topic": "Number series",
+    "text": "Which choice indicates the two numbers that will come next in the series: 1, 6, 12, 19, __, __?",
+    "options": [
+      {
+        "id": "1",
+        "text": "35, 24"
+      },
+      {
+        "id": "2",
+        "text": "27, 28"
+      },
+      {
+        "id": "3",
+        "text": "27, 36"
+      },
+      {
+        "id": "4",
+        "text": "28, 24"
+      },
+      {
+        "id": "5",
+        "text": "27, 24"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "The increments are 5, 6, 7, 8 and 9, giving 27 and 36.",
+    "sourceType": "From PDF",
+    "sourcePage": 804,
+    "printedQuestion": 5,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-804-6",
+    "topic": "Letter series",
+    "text": "Which choice indicates the two letters that will come next in the series: A, B, O, E, F, O, I, J, O, __, __?",
+    "options": [
+      {
+        "id": "1",
+        "text": "M, N"
+      },
+      {
+        "id": "2",
+        "text": "L, K"
+      },
+      {
+        "id": "3",
+        "text": "L, O"
+      },
+      {
+        "id": "4",
+        "text": "K, N"
+      },
+      {
+        "id": "5",
+        "text": "L, N"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Each pair begins four letters after the preceding pair: AB, EF, IJ, MN; O separates the pairs.",
+    "sourceType": "From PDF",
+    "sourcePage": 804,
+    "printedQuestion": 6,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-819-48",
+    "topic": "Symbol operations",
+    "text": "In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 803 − 11 × 15 + 12 ÷ 163?",
+    "options": [
+      {
+        "id": "1",
+        "text": "56"
+      },
+      {
+        "id": "2",
+        "text": "120"
+      },
+      {
+        "id": "3",
+        "text": "240"
+      },
+      {
+        "id": "4",
+        "text": "66"
+      },
+      {
+        "id": "5",
+        "text": "86"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Replace the signs: 803 ÷ 11 − 15 × 12 + 163 = 56.",
+    "sourceType": "From PDF",
+    "sourcePage": 819,
+    "printedQuestion": 48,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-68-24",
+    "topic": "Synonyms",
+    "text": "Choose the word that replaces “assist” without changing the sense: Will you kindly assist at this critical moment.",
+    "options": [
+      {
+        "id": "1",
+        "text": "Defend"
+      },
+      {
+        "id": "2",
+        "text": "Pay"
+      },
+      {
+        "id": "3",
+        "text": "Aid"
+      },
+      {
+        "id": "4",
+        "text": "Pray"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Aid means assist or help.",
+    "sourceType": "From PDF",
+    "sourcePage": 68,
+    "printedQuestion": 24,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-70-30",
+    "topic": "Dictionary order",
+    "text": "Which word comes last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Hop"
+      },
+      {
+        "id": "2",
+        "text": "Hope"
+      },
+      {
+        "id": "3",
+        "text": "Hook"
+      },
+      {
+        "id": "4",
+        "text": "Home"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Hope follows Hop, Hook and Home alphabetically.",
+    "sourceType": "From PDF",
+    "sourcePage": 70,
+    "printedQuestion": 30,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-70-32",
+    "topic": "Synonyms",
+    "text": "Choose the word that replaces “trustworthy” without changing the sense: My servant is a trustworthy lad.",
+    "options": [
+      {
+        "id": "1",
+        "text": "Dependable"
+      },
+      {
+        "id": "2",
+        "text": "Anxious"
+      },
+      {
+        "id": "3",
+        "text": "Confident"
+      },
+      {
+        "id": "4",
+        "text": "Desirable"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "A trustworthy person is dependable.",
+    "sourceType": "From PDF",
+    "sourcePage": 70,
+    "printedQuestion": 32,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-71-34",
+    "topic": "Dictionary order",
+    "text": "Which word comes last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Intersect"
+      },
+      {
+        "id": "2",
+        "text": "Interrupt"
+      },
+      {
+        "id": "3",
+        "text": "Knife"
+      },
+      {
+        "id": "4",
+        "text": "Have"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Knife begins with K, after H and I.",
+    "sourceType": "From PDF",
+    "sourcePage": 71,
+    "printedQuestion": 34,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-71-35",
+    "topic": "Arithmetic",
+    "text": "The number which is greater by 2 than 4/5 of 55 is",
+    "options": [
+      {
+        "id": "1",
+        "text": "23"
+      },
+      {
+        "id": "2",
+        "text": "42"
+      },
+      {
+        "id": "3",
+        "text": "31"
+      },
+      {
+        "id": "4",
+        "text": "46"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Four-fifths of 55 is 44; adding 2 gives 46.",
+    "sourceType": "From PDF",
+    "sourcePage": 71,
+    "printedQuestion": 35,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-71-36",
+    "topic": "Dictionary order",
+    "text": "Which word comes last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Bug"
+      },
+      {
+        "id": "2",
+        "text": "Legacy"
+      },
+      {
+        "id": "3",
+        "text": "Native"
+      },
+      {
+        "id": "4",
+        "text": "Stampede"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Stampede begins with S, after B, L and N.",
+    "sourceType": "From PDF",
+    "sourcePage": 71,
+    "printedQuestion": 36,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-71-37",
+    "topic": "Dictionary order",
+    "text": "Which word comes last in the dictionary?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Lawn"
+      },
+      {
+        "id": "2",
+        "text": "Bubble"
+      },
+      {
+        "id": "3",
+        "text": "Demonstrate"
+      },
+      {
+        "id": "4",
+        "text": "Napkin"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Napkin begins with N, after B, D and L.",
+    "sourceType": "From PDF",
+    "sourcePage": 71,
+    "printedQuestion": 37,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-71-38",
+    "topic": "Arithmetic",
+    "text": "A man has a big bag containing nine small bags, each containing three very small purses. Each small purse has three paise. What is the total money?",
+    "options": [
+      {
+        "id": "1",
+        "text": "30 paise"
+      },
+      {
+        "id": "2",
+        "text": "9 paise"
+      },
+      {
+        "id": "3",
+        "text": "81 paise"
+      },
+      {
+        "id": "4",
+        "text": "54 paise"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "There are 9 × 3 purses, each with 3 paise: 81 paise.",
+    "sourceType": "From PDF",
+    "sourcePage": 71,
+    "printedQuestion": 38,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-80-23",
+    "topic": "Synonyms",
+    "text": "Choose the word that replaces “hate” without changing the sense: He advised to hate the immoral persons.",
+    "options": [
+      {
+        "id": "1",
+        "text": "Mice"
+      },
+      {
+        "id": "2",
+        "text": "Detest"
+      },
+      {
+        "id": "3",
+        "text": "Resist"
+      },
+      {
+        "id": "4",
+        "text": "Rebel"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Detest means hate intensely.",
+    "sourceType": "From PDF",
+    "sourcePage": 80,
+    "printedQuestion": 23,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-80-24",
+    "topic": "Arithmetic",
+    "text": "Two inkpots cost as much as three books, and seven books cost the same as three days’ wages of a labourer. His daily wage is 196 paisa. What is the cost of one inkpot?",
+    "options": [
+      {
+        "id": "1",
+        "text": "198 paisa"
+      },
+      {
+        "id": "2",
+        "text": "120 paisa"
+      },
+      {
+        "id": "3",
+        "text": "14 paisa"
+      },
+      {
+        "id": "4",
+        "text": "126 paisa"
+      }
+    ],
+    "correctOptionId": "4",
+    "explanation": "Seven books cost 3 × 196 = 588 paisa, so one book costs 84 and one inkpot costs 3 × 84 ÷ 2 = 126 paisa.",
+    "sourceType": "From PDF",
+    "sourcePage": 80,
+    "printedQuestion": 24,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-80-25",
+    "topic": "Synonyms",
+    "text": "Choose the word that replaces “adequate” without changing the sense: He shall make adequate arrangement for your departure.",
+    "options": [
+      {
+        "id": "1",
+        "text": "accurate"
+      },
+      {
+        "id": "2",
+        "text": "sufficient"
+      },
+      {
+        "id": "3",
+        "text": "alike"
+      },
+      {
+        "id": "4",
+        "text": "against"
+      }
+    ],
+    "correctOptionId": "2",
+    "explanation": "Adequate means sufficient for the purpose.",
+    "sourceType": "From PDF",
+    "sourcePage": 80,
+    "printedQuestion": 25,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-33-25",
+    "topic": "Odd one out",
+    "text": "Which word does not belong to the same class as the others?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Desirable"
+      },
+      {
+        "id": "2",
+        "text": "Abominable"
+      },
+      {
+        "id": "3",
+        "text": "Detestable"
+      },
+      {
+        "id": "4",
+        "text": "Hateful"
+      },
+      {
+        "id": "5",
+        "text": "Offensive"
+      }
+    ],
+    "correctOptionId": "1",
+    "explanation": "Desirable is favourable, while the other words express an unfavourable quality.",
+    "sourceType": "From PDF",
+    "sourcePage": 33,
+    "printedQuestion": 25,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  },
+  {
+    "id": "pdf-42-7",
+    "topic": "Word relationships",
+    "text": "Which pair is different from the other pairs?",
+    "options": [
+      {
+        "id": "1",
+        "text": "Announce and Advertise"
+      },
+      {
+        "id": "2",
+        "text": "Hate and Detest"
+      },
+      {
+        "id": "3",
+        "text": "Declare and Cancel"
+      },
+      {
+        "id": "4",
+        "text": "Admire and Adore"
+      }
+    ],
+    "correctOptionId": "3",
+    "explanation": "Declare and cancel contrast in meaning; the other pairs have similar meanings.",
+    "sourceType": "From PDF",
+    "sourcePage": 42,
+    "printedQuestion": 7,
+    "printedKeyStatus": "Not yet located; independent solution only"
+  }
+]

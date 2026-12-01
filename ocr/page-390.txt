@@ -1,0 +1,28 @@
+25
+VSSVTD
+CLASSB
+2
+26.
+Remembering is to Forgetting as Knowledge is to
+(1)Foolish(2)ignorance
+illiterate
+(4)Learned(5)Rustic
+B
+TO
+A8
+18
+18
+TO
+Subtrac(When 12 pence = 1 shilling and 20 shillings =1 pound）
+Shilling
+Pence
+Pound
+家
+X
+X
+7
+8
+7
+5
+2
+2

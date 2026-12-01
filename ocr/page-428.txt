@@ -1,0 +1,7 @@
+theseries:
+CLASSB
+25.
+CLASSA
+4
+24.
+Write the nurnber f tehgurwhichwill cone next in the series:

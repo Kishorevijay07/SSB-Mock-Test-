@@ -1,0 +1,24 @@
+20
+CLASSB
+4
+30.
+Wealth is toPoverty as Healthis to
+(1)
+Hunger
+(2)
+Medicine
+(3)
+Weakness
+4
+Diseast
+(5)
+Discomfort
+31.
+A
+BHAIYA
+B
+IS
+TO
+AS
+IS
+TO

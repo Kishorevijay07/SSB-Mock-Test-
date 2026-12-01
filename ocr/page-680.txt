@@ -1,0 +1,20 @@
+JNTTEST3
+GROUPP.
+GROUFB
+2.
+Find if the two cues are alike.Write Yesor oon the ans
+sneet.
+C
+3.
+A proverb with four possible meanings is given below.Write the seis
+number of meaning which you regard as correct.
+Proverb:'Man is a social animal'
+Possible Meanings:-
+(1)
+Animaisare closelyrelated to humanbeings.
+(2)
+Man is the fnestofgod amonganimals
+(3)
+Man cannot be an island unto himself.
+(4)
+Man cannotlivewithout the society of animals.

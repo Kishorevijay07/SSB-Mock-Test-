@@ -1,0 +1,46 @@
+import json
+from pathlib import Path
+items=json.loads(Path('ocr/reviewed-candidates.json').read_text(encoding='utf8'))
+out=[q for q in items if q['id']=='pdf-2-3']
+def add(n,p,topic,text,opts,key,explanation):
+ out.append(dict(id=f'pdf-{p}-{n}',topic=topic,text=text,options=[dict(id=str(i+1),text=v) for i,v in enumerate(opts)],correctOptionId=str(key),explanation=explanation,sourceType='From PDF',sourcePage=p,answerKeyPage=62))
+out[0]['answerKeyPage']=62;out[0].pop('printedKeyStatus',None);out[0].pop('printedQuestion',None)
+add(5,3,'Reasoning','An efficient management initiates labour-strikes, and later on works against them to make them a success. Which choice applies best to the statement?',['True','Probable','False','Absurd'],4,'The statement is internally contradictory: working against strikes cannot make those strikes a success.')
+add(7,3,'Reasoning','India is a secular state because:',['The President of the country lives in seclusion.','There is full freedom of speech and writing.','Indian Government has no religion and treats all religions at par.','Indians are orthodox and God-fearing men.'],3,'A secular state does not adopt a religion and treats religions equally.')
+add(11,4,'Synonyms','Choose the word that can replace “Repair” without changing its meaning: Repair this shirt in the best possible way.',['Sew','Shoes','Couple','Mend'],4,'Mend means to repair.')
+add(28,6,'Synonyms','Choose the word that can replace “hate” without changing its meaning: He advised to hate the immoral persons.',['Mice','Detest','Resist','Rebel'],2,'Detest means hate intensely.')
+add(33,7,'Dictionary order','Which word will come last in the dictionary?',['Trophy','Vertex','Ulterior','Rabbit'],2,'Vertex begins with V, after R, T and U.')
+add(34,7,'Dictionary order','Which word will come last in the dictionary?',['Jaw','Jork','Junior','Juice'],3,'Junior follows Jaw and Jork; within Ju, n follows i in Juice.')
+add(36,7,'Dictionary order','Which word will come last in the dictionary?',['Spider','Depart','Label','Budget'],1,'Spider begins with S, after B, D and L.')
+add(39,7,'Dictionary order','Which word will come last in the dictionary?',['Wicket','Homage','Ugly','Quack'],1,'Wicket begins with W, after H, Q and U.')
+add(40,8,'Arithmetic','A gave a ten rupee note to a bearer to be changed for two ice creams costing 95 paise each. After paying a tip to the bearer he had only seven rupees and twenty paise left. The tip given to the bearer was:',['135 paise','90 paise','25 paise','85 paise'],2,'1000 − 2 × 95 − 720 = 90 paise.')
+add(5,19,'Analogies','Gold is to Ornament as Wood is to',['Forest','Tree','Furniture','Saw-dust','Timber'],3,'Gold is a material used to make ornaments, as wood is used to make furniture.')
+add(15,21,'Odd one out','Which word does not belong to the same class as the others?',['Hat','Head','Cap','Turban','Helmet'],2,'Head is a body part; the others are worn on the head.')
+add(20,22,'Analogies','Fan is to Blades as Wheel is to',['Car','Machine','Spokes','Form','Motion'],3,'Blades are components of a fan; spokes are components of a wheel.')
+add(26,24,'Analogies','Remembering is to Forgetting as Knowledge is to',['Foolish','Ignorance','Illiterate','Learned','Rustic'],2,'Remembering and forgetting are opposites, as are knowledge and ignorance.')
+add(4,29,'Analogies','Medicine is to Doctor as Education is to',['Book','School','Teacher','University','Lesson'],3,'A doctor practices medicine; a teacher provides education.')
+add(25,33,'Odd one out','Which word does not belong to the same class as the others?',['Desirable','Abominable','Detestable','Hateful','Offensive'],1,'Desirable is favourable; the other words express unfavourable qualities.')
+add(7,42,'Word relationships','Which pair is different from the other pairs?',['Announce and Advertise','Hate and Detest','Declare and Cancel','Admire and Adore'],3,'Declare and cancel differ in meaning; the other pairs are similar in meaning.')
+add(6,19,'Visual analogy','Figures A and B are related. Which numbered figure has the same relationship to figure C?',['Figure 1','Figure 2','Figure 3','Figure 4','Figure 5'],1,'Rotate the three symbols in A by 180 degrees to obtain B. Applying the same rotation to C gives figure 1.')
+out[-1]['image']='/oir/b06.svg'
+add(13,21,'Visual series','Which numbered figure comes next in the series?',['Figure 1','Figure 2','Figure 3','Figure 4','Figure 5'],3,'The groups have four rectangles then one triangle, three rectangles then two triangles, and two rectangles then three triangles.')
+out[-1]['image']='/oir/b13.svg'
+add(2,29,'Visual series','Which numbered figure comes next in the series?',['Figure 1','Figure 2','Figure 3','Figure 4','Figure 5'],2,'Every other shape is a rectangle, while the intervening shapes alternate between triangle and circle.')
+out[-1]['image']='/oir/c02.svg'
+add(35,7,'Number patterns','How many 4s come just after 9 in the following numbers? 4 9 4 3 9 2 4 9 1 2 9 4 5 7 3 8 9 3 2 1 4 9 4 1 9 4 3 4 9',['2','5','6','4'],4,'The adjacent pair 9, 4 occurs four times.')
+add(11,44,'Word rearrangement','Which choice is the last letter of the arranged word from the jumbled spelling G I G N I R B N?',['R','I','G','N'],3,'The letters rearrange to BRINGING, which ends in G.')
+add(13,44,'Word relationships','Which pair is different from the other pairs?',['Hunt and Explore','Pursue and Follow','Investigate and Probe','Search and Secret'],4,'The first three pairs have similar meanings; search and secret do not.')
+add(23,49,'Odd one out','Which word does not belong to the same class as the others?',['Dove','Crow','Pigeon','Sparrow','Hawk'],5,'A hawk is a bird of prey; the others are not raptors.')
+add(27,51,'Number patterns','If 4 × 3 = 34, 17 × 98 = 8971, and 25 × 12 = 2152, then 28 × 35 = ?',['5832','3528','3285','5382'],4,'Reverse the order of the digits of the second number and then the first: 35 becomes 53 and 28 becomes 82.')
+add(31,53,'Odd one out','Which word does not belong to the same class as the others?',['Work','Labour','Rest','Task','Toil'],3,'Rest is the absence of work; the other words relate to work.')
+add(41,58,'Analogies','THIS is to THAT as NEAR is to',['THOSE','THESE','FAR','CLEAR','CLOSE'],3,'This and that contrast proximity and distance, as do near and far.')
+add(13,30,'Analogies','Black is to White as Virtue is to',['Red','Wisdom','Vice','Power','Purity'],3,'Black and white are opposites, as are virtue and vice.')
+add(22,32,'Odd one out','Which word does not belong to the same class as the others?',['Eye','Nose','Lip','Face','Forehead'],4,'Eye, nose, lip and forehead are parts of the face; face is the whole.')
+add(30,34,'Analogies','Wealth is to Poverty as Health is to',['Hunger','Medicine','Weakness','Disease','Discomfort'],4,'Wealth and poverty contrast, as do health and disease.')
+add(33,35,'Analogies','Speech is to Dumb as Writing is to',['Blind','Dumb','Illiterate','Uneducated','Foolish'],3,'The test pairs an inability to speak with an inability to write; “illiterate” is the closest offered choice.')
+add(37,56,'Number patterns','If 3 × 2 = 94, 4 × 1 = 161, 4 × 5 = 1625, 9 × 8 = 8164, and 7 × 6 = 4936, then 2 × 2 = ?',['4884','11','44','486'],3,'Write the square of each number in order: 2 squared is 4 and 2 squared is 4, giving 44.')
+add(47,59,'Coding','If UGDC means WIFE, QFMPR means',['SHORT','SHARP','QUICK','SHORE','RIVAL'],1,'Move each letter forward two places: Q F M P R becomes S H O R T.')
+add(21,32,'Visual series','Which numbered figure comes next in the series?',['Figure 1','Figure 2','Figure 3','Figure 4','Figure 5'],5,'A semicircle is added to the next side and the previous semicircle is then removed. After the right and top pair, only the top semicircle remains.')
+out[-1]['image']='/oir/c21.png'
+Path('src/verified-questions.json').write_text(json.dumps(out,indent=2,ensure_ascii=False),encoding='utf8')
+print(len(out))

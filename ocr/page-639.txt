@@ -1,0 +1,12 @@
+21
+22
+T()
+IS
+23
+CLASSA
+24
+Successis toEtfortasHabit
+(1)Drinking
+(2)Smoking
+(3)WorkA)Practice
+(5)Reiorm

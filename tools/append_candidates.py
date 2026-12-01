@@ -1,0 +1,13 @@
+from pathlib import Path
+p=Path('tools/review_candidates.py');s=p.read_text(encoding='utf8'); key="Path('ocr/reviewed-candidates.json').write_text"
+extra='''add(17,810,'Odd one out','Which one of the following words does not belong to the same class as the other?',['Psychology','Physiology','Ecology','Geology','Apology'],5,'Apology is not a field of scientific study; the other choices are disciplines.')
+add(18,810,'Symbol operations','In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 5 + 100 × 15 ÷ 10 + 15 − 10?',['100','150','500','200','350'],3,'Replace the signs: 5 × 100 − 15 + 10 × 15 ÷ 10 = 500.')
+add(19,810,'Symbol operations','In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 12 + 9 ÷ 108 − 6 × 37?',['144','107','89','113','98'],3,'Replace the signs: 12 × 9 + 108 ÷ 6 − 37 = 89.')
+add(20,810,'Symbol operations','In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 391 − 17 × 19 + 13 ÷ 293?',['89','88','79','78','69'],5,'Replace the signs: 391 ÷ 17 − 19 × 13 + 293 = 69.')
+add(21,810,'Symbol operations','In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 354 ÷ 15 + 9 × 975 − 39?',['454','453','464','474','473'],3,'Replace the signs: 354 + 15 × 9 − 975 ÷ 39 = 464.')
+add(22,810,'Symbol operations','In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 42 + 68 × 39 ÷ 396 − 18?',['2789','2800','2839','2399','2879'],3,'Replace the signs: 42 × 68 − 39 + 396 ÷ 18 = 2839.')
+add(5,804,'Number series','Which choice indicates the two numbers that will come next in the series: 1, 6, 12, 19, __, __?',['35, 24','27, 28','27, 36','28, 24','27, 24'],3,'The increments are 5, 6, 7, 8 and 9, giving 27 and 36.')
+add(6,804,'Letter series','Which choice indicates the two letters that will come next in the series: A, B, O, E, F, O, I, J, O, __, __?',['M, N','L, K','L, O','K, N','L, N'],1,'Each pair begins four letters after the preceding pair: AB, EF, IJ, MN; O separates the pairs.')
+add(48,819,'Symbol operations','In an imaginary mathematical system + means multiplication, × means subtraction, ÷ means addition and − means division. What is 803 − 11 × 15 + 12 ÷ 163?',['56','120','240','66','86'],1,'Replace the signs: 803 ÷ 11 − 15 × 12 + 163 = 56.')
+'''
+s=s.replace(key,extra+key);p.write_text(s,encoding='utf8')

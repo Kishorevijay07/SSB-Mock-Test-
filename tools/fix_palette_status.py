@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('src/main.tsx');s=p.read_text(encoding='utf8');s=s.replace("{Object.keys(attempt?.answers||{}).length} / 100 answered", "{answered} / 100 answered");s=s.replace("${attempt?.answers[q.id]?'answered ':''}", "${scoreAnswer(q)?'answered ':''}");s=s.replace("${attempt?.answers[q.id]?'answered':'unanswered'}", "${scoreAnswer(q)?'answered':'unanswered'}");p.write_text(s,encoding='utf8')

@@ -1,0 +1,17 @@
+INTELLIGENCETESTNo6
+Find two pairs of letters which should come next in the series:
+CC
+11)
+EE
+FF.
+2
+Write the nomber of the figure which willcome next in the eries:
+3
+Write the muuber ofthe figutewlichwillceme next in the series:
+Medicine isto Docter ns Educatior ito
+(Bcok
+(2)School
+(3)Tencher
+(4)University
+(5)Leason
+ScannedbyCamScanner

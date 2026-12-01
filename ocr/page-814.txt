@@ -1,0 +1,49 @@
+29
+Find thenumber of thecorrect word.
+Thumb is to hand as toe is to
+1-LEG
+2-ARM
+3-FOOT
+5-LIMB
+30
+Find the numberof thewordwhichwill come LAsT in the dlctionary.
+1-EVENT
+2-EVIL
+3-EVERY
+4-EVIDENT
+5-EVOKE
+31
+Find theSECONDletterof therearangedword.
+OMM E ECCN is same as begin.
+(1)0
+(2)M
+(3）E
+()C
+(5）N
+32.
+Find thenumberof theLASTwordof therearrangedsentence.
+2
+3
+4
+5
+honesty
+6
+is
+his
+for
+he
+(1)1
+(2）4
+A
+(3）2
+(4）5
+(5）6
+33
+Find the numberof thecorrect answer.
+If10=4.11=15.12=27,13=40,
+then14=?
+1-7
+2-28
+3-27
+4-54
+5-44
