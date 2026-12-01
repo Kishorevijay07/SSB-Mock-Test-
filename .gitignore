@@ -28,6 +28,8 @@ lerna-debug.log*
 .cache/
 .eslintcache
 coverage/
+playwright-report/
+test-results/
 
 # Python (tools/)
 __pycache__/
